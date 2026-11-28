@@ -21,12 +21,12 @@
       "type": "gold"
     },
     {
-      "name": "Пиво Махно(gamenew_joy)",
+      "name": "HellDream",
       "amount": "25000 RUB",
       "type": "gold"
     },
     {
-      "name": "HellDream",
+      "name": "Пиво Махно(gamenew_joy)",
       "amount": "25000 RUB",
       "type": "gold"
     },
@@ -46,17 +46,17 @@
       "type": "gold"
     },
     {
+      "name": "Аноним",
+      "amount": "15000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
+      "amount": "15000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "HellDream",
-      "amount": "15000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "15000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
       "amount": "15000 RUB",
       "type": "gold"
     },
@@ -79,78 +79,78 @@
   "year": [
     {
       "name": "izack25",
-      "amount": "7695.94 BYN",
+      "amount": "209470 RUB",
       "type": "gold"
     },
     {
       "name": "lilShkeks",
-      "amount": "3755.08 BYN",
+      "amount": "102700.9 RUB",
       "type": "gold"
     },
     {
       "name": "Аноним",
-      "amount": "2343.58 BYN",
+      "amount": "63786.49 RUB",
       "type": "gold"
     },
     {
       "name": "TihiyUzh",
-      "amount": "1623.49 BYN",
+      "amount": "44189 RUB",
       "type": "gold"
     },
     {
       "name": "CyborgRasty",
-      "amount": "1190.15 BYN",
+      "amount": "32393 RUB",
       "type": "gold"
     },
     {
       "name": "PanterA",
-      "amount": "1132.84 BYN",
+      "amount": "30832 RUB",
       "type": "gold"
     },
     {
       "name": "TentriheR",
-      "amount": "1049.9 BYN",
+      "amount": "28580 RUB",
       "type": "gold"
     },
     {
       "name": "МиссHorek",
-      "amount": "962.6 BYN",
-      "type": "normal"
+      "amount": "26199 RUB",
+      "type": "gold"
     },
     {
       "name": "какащке",
-      "amount": "775.27 BYN",
-      "type": "normal"
+      "amount": "21100 RUB",
+      "type": "gold"
     },
     {
       "name": "Alan_wert",
-      "amount": "699.9 BYN",
-      "type": "normal"
+      "amount": "19051 RUB",
+      "type": "gold"
     },
     {
       "name": "Cmerty1",
-      "amount": "589.32 BYN",
-      "type": "normal"
+      "amount": "16041.7 RUB",
+      "type": "gold"
     },
     {
       "name": "UnkAut",
-      "amount": "514.4 BYN",
-      "type": "normal"
+      "amount": "14000 RUB",
+      "type": "gold"
     },
     {
       "name": "Какащке",
-      "amount": "495.32 BYN",
-      "type": "normal"
+      "amount": "13481.56 RUB",
+      "type": "gold"
     },
     {
       "name": "MEGA_LZGYZKA",
-      "amount": "383.9 BYN",
-      "type": "normal"
+      "amount": "10449.1 RUB",
+      "type": "gold"
     },
     {
       "name": "Пиво Махно(gamenew_joy)",
-      "amount": "330.41 BYN",
-      "type": "normal"
+      "amount": "8993 RUB",
+      "type": "gold"
     }
   ],
   "month": [
