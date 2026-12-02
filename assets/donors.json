@@ -84,27 +84,27 @@
     },
     {
       "name": "lilShkeks",
-      "amount": "103200.9 RUB",
+      "amount": "106644.9 RUB",
       "type": "gold"
     },
     {
       "name": "Аноним",
-      "amount": "63790.31 RUB",
+      "amount": "70991.31 RUB",
       "type": "gold"
     },
     {
       "name": "TihiyUzh",
-      "amount": "44189 RUB",
+      "amount": "46789 RUB",
       "type": "gold"
     },
     {
       "name": "CyborgRasty",
-      "amount": "32393 RUB",
+      "amount": "33493 RUB",
       "type": "gold"
     },
     {
       "name": "PanterA",
-      "amount": "30832 RUB",
+      "amount": "31832 RUB",
       "type": "gold"
     },
     {
@@ -118,23 +118,23 @@
       "type": "gold"
     },
     {
+      "name": "Alan_wert",
+      "amount": "22851 RUB",
+      "type": "gold"
+    },
+    {
       "name": "какащке",
       "amount": "21100 RUB",
       "type": "gold"
     },
     {
-      "name": "Alan_wert",
-      "amount": "19051 RUB",
-      "type": "gold"
-    },
-    {
       "name": "Cmerty1",
-      "amount": "16041.7 RUB",
+      "amount": "18541.7 RUB",
       "type": "gold"
     },
     {
       "name": "UnkAut",
-      "amount": "14000 RUB",
+      "amount": "18106 RUB",
       "type": "gold"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "name": "MEGA_LZGYZKA",
-      "amount": "10449.1 RUB",
+      "amount": "11649.1 RUB",
       "type": "gold"
     },
     {
@@ -175,16 +175,10 @@
       "type": "gold"
     },
     {
-      "name": "lilShkeks",
+      "name": "Cmerty1",
       "amount": "2000 RUB",
       "type": "gold"
     }
   ],
-  "stream": [
-    {
-      "name": "Dalecko",
-      "amount": "250 RUB",
-      "type": "normal"
-    }
-  ]
+  "stream": []
 }
