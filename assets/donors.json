@@ -6,17 +6,17 @@
       "type": "gold"
     },
     {
-      "name": "Alan_Wert",
-      "amount": "50000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "DeStarInd",
       "amount": "50000 RUB",
       "type": "gold"
     },
     {
       "name": "HellDream",
+      "amount": "50000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Alan_Wert",
       "amount": "50000 RUB",
       "type": "gold"
     },
@@ -36,11 +36,6 @@
       "type": "gold"
     },
     {
-      "name": "Alan_Wert",
-      "amount": "20000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "TheSoul",
       "amount": "20000 RUB",
       "type": "gold"
@@ -56,17 +51,22 @@
       "type": "gold"
     },
     {
-      "name": "Аноним",
-      "amount": "15000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "15000 RUB",
+      "name": "Alan_Wert",
+      "amount": "20000 RUB",
       "type": "gold"
     },
     {
       "name": "HellDream",
+      "amount": "15000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
+      "amount": "15000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
       "amount": "15000 RUB",
       "type": "gold"
     },
