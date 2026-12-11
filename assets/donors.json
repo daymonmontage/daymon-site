@@ -6,17 +6,17 @@
       "type": "gold"
     },
     {
-      "name": "Alan_Wert",
-      "amount": "50000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "DeStarInd",
       "amount": "50000 RUB",
       "type": "gold"
     },
     {
       "name": "HellDream",
+      "amount": "50000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Alan_Wert",
       "amount": "50000 RUB",
       "type": "gold"
     },
@@ -26,18 +26,13 @@
       "type": "gold"
     },
     {
-      "name": "HellDream",
-      "amount": "25000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "Пиво Махно(gamenew_joy)",
       "amount": "25000 RUB",
       "type": "gold"
     },
     {
-      "name": "Alan_Wert",
-      "amount": "20000 RUB",
+      "name": "HellDream",
+      "amount": "25000 RUB",
       "type": "gold"
     },
     {
@@ -56,17 +51,22 @@
       "type": "gold"
     },
     {
-      "name": "Аноним",
-      "amount": "15000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "15000 RUB",
+      "name": "Alan_Wert",
+      "amount": "20000 RUB",
       "type": "gold"
     },
     {
       "name": "HellDream",
+      "amount": "15000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
+      "amount": "15000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
       "amount": "15000 RUB",
       "type": "gold"
     },
@@ -89,7 +89,7 @@
     },
     {
       "name": "Аноним",
-      "amount": "80999.23 RUB",
+      "amount": "80996.53 RUB",
       "type": "gold"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "name": "Какащке",
-      "amount": "13483.4 RUB",
+      "amount": "13482.99 RUB",
       "type": "gold"
     },
     {
