@@ -41,6 +41,16 @@
       "type": "gold"
     },
     {
+      "name": "Аноним",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -101,7 +111,7 @@
       "type": "gold"
     },
     {
-      "name": "Cmerty1",
+      "name": "TihiyUzh",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -136,16 +146,6 @@
       "type": "gold"
     },
     {
-      "name": "Аноним",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "Пиво Махно(gamenew_joy)",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -171,7 +171,7 @@
       "type": "gold"
     },
     {
-      "name": "TihiyUzh",
+      "name": "Cmerty1",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -197,6 +197,11 @@
     },
     {
       "name": "CyborgRasty",
+      "amount": "4 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Весёлый молочник",
       "amount": "4 000 RUB",
       "type": "gold"
     },
@@ -284,14 +289,14 @@
       "name": "EGR",
       "amount": "3 000 RUB",
       "type": "gold"
-    },
-    {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
     }
   ],
   "year": [
+    {
+      "name": "оуджизок aka ogyzok",
+      "amount": "1 536.67 RUB",
+      "type": "gold"
+    },
     {
       "name": "Edward_dragon",
       "amount": "1 400 RUB",
@@ -368,17 +373,17 @@
       "type": "gold"
     },
     {
-      "name": "klak",
-      "amount": "1 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "fenomenp",
       "amount": "1 000 RUB",
       "type": "gold"
     },
     {
       "name": "Siska",
+      "amount": "1 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "klak",
       "amount": "1 000 RUB",
       "type": "gold"
     },
@@ -403,7 +408,7 @@
       "type": "normal"
     },
     {
-      "name": "Fazik",
+      "name": "rysty_7274",
       "amount": "750 RUB",
       "type": "normal"
     },
@@ -413,7 +418,7 @@
       "type": "normal"
     },
     {
-      "name": "rysty_7274",
+      "name": "Fazik",
       "amount": "750 RUB",
       "type": "normal"
     },
@@ -428,12 +433,12 @@
       "type": "normal"
     },
     {
-      "name": "бобер",
+      "name": "auntieevasya",
       "amount": "700 RUB",
       "type": "normal"
     },
     {
-      "name": "auntieevasya",
+      "name": "бобер",
       "amount": "700 RUB",
       "type": "normal"
     },
@@ -443,12 +448,7 @@
       "type": "normal"
     },
     {
-      "name": "Monday box",
-      "amount": "600 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "N3k1n",
+      "name": "izack25(человек зарплата)",
       "amount": "600 RUB",
       "type": "normal"
     },
@@ -458,7 +458,12 @@
       "type": "normal"
     },
     {
-      "name": "izack25(человек зарплата)",
+      "name": "N3k1n",
+      "amount": "600 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Monday box",
       "amount": "600 RUB",
       "type": "normal"
     },
@@ -473,31 +478,6 @@
       "type": "normal"
     },
     {
-      "name": "Slepoeiglyxoe",
-      "amount": "500 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "Артэмий гусев",
-      "amount": "500 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "Lone_wolf она же Нята",
-      "amount": "500 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "Партизан",
-      "amount": "500 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "Myauru",
-      "amount": "500 RUB",
-      "type": "normal"
-    },
-    {
       "name": "Тагир Маджулов",
       "amount": "500 RUB",
       "type": "normal"
@@ -508,12 +488,22 @@
       "type": "normal"
     },
     {
-      "name": "Смешной бобёр",
+      "name": "Ser Krevetka",
       "amount": "500 RUB",
       "type": "normal"
     },
     {
-      "name": "Ser Krevetka",
+      "name": "Артэмий гусев",
+      "amount": "500 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Slepoeiglyxoe",
+      "amount": "500 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Партизан",
       "amount": "500 RUB",
       "type": "normal"
     },
@@ -523,7 +513,22 @@
       "type": "normal"
     },
     {
+      "name": "Смешной бобёр",
+      "amount": "500 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Lone_wolf она же Нята",
+      "amount": "500 RUB",
+      "type": "normal"
+    },
+    {
       "name": "bobyfka",
+      "amount": "500 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Myauru",
       "amount": "500 RUB",
       "type": "normal"
     },
@@ -543,12 +548,12 @@
       "type": "normal"
     },
     {
-      "name": "Билевский черкаш",
+      "name": "SpheNay4",
       "amount": "400 RUB",
       "type": "normal"
     },
     {
-      "name": "SpheNay4",
+      "name": "Билевский черкаш",
       "amount": "400 RUB",
       "type": "normal"
     },
@@ -558,27 +563,22 @@
       "type": "normal"
     },
     {
-      "name": "Barrett_Mitchell",
+      "name": "Dark",
+      "amount": "300 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Черт",
+      "amount": "300 RUB",
+      "type": "normal"
+    },
+    {
+      "name": "Yukkina_1",
       "amount": "300 RUB",
       "type": "normal"
     },
     {
       "name": "gilsed(NI KITA)",
-      "amount": "300 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "sotus",
-      "amount": "300 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "Kokika123213",
-      "amount": "300 RUB",
-      "type": "normal"
-    },
-    {
-      "name": "lipri9201",
       "amount": "300 RUB",
       "type": "normal"
     }
@@ -610,5 +610,11 @@
       "type": "gold"
     }
   ],
-  "stream": []
+  "stream": [
+    {
+      "name": "Весёлый молочник",
+      "amount": "4 000 RUB",
+      "type": "gold"
+    }
+  ]
 }
