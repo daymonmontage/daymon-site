@@ -30951,7 +30951,7 @@
   {
     "id": "32982",
     "name": "Grand Theft Auto V",
-    "count": 147,
+    "count": 149,
     "clips": [
       {
         "id": "GlamorousLightBorkPupper-u5KOxwu5C9CIPkMi",
@@ -32128,6 +32128,22 @@
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/32286a32-b359-4a34-b060-9e37a4ee803c/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/EncouragingBraveRavenOpieOP-5SwBhruE1xfByMiI",
         "created_at": "2026-12-17T20:19:23Z"
+      },
+      {
+        "id": "SweetAmericanSaladSeemsGood-knEoBCtb8XPNKaAx",
+        "title": "случайность",
+        "views": 1,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9fb21bcd-fc8a-46d3-81da-cf1fddb2738e/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/SweetAmericanSaladSeemsGood-knEoBCtb8XPNKaAx",
+        "created_at": "2026-12-17T23:48:52Z"
+      },
+      {
+        "id": "DelightfulPhilanthropicGarbageJKanStyle-Yx3r3gPBCB7xFICj",
+        "title": "с новым годом ёпта",
+        "views": 1,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fac042b9-1406-47ed-9d9f-dbad33188ad6/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/DelightfulPhilanthropicGarbageJKanStyle-Yx3r3gPBCB7xFICj",
+        "created_at": "2026-12-18T00:35:22Z"
       }
     ],
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-285x380.jpg"
