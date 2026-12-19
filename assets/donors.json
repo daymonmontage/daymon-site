@@ -26,7 +26,22 @@
       "type": "gold"
     },
     {
-      "name": "Cmerty1",
+      "name": "TihiyUzh",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -87,26 +102,6 @@
     },
     {
       "name": "lilShkeks",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "TihiyUzh",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -136,21 +131,6 @@
       "type": "gold"
     },
     {
-      "name": "mazellovvv",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "Пиво Махно(gamenew_joy)",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -176,6 +156,26 @@
       "type": "gold"
     },
     {
+      "name": "Аноним",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Cmerty1",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "mazellovvv",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "МиссHorek",
       "amount": "4 999 RUB",
       "type": "gold"
@@ -186,7 +186,7 @@
       "type": "gold"
     },
     {
-      "name": "Весёлый молочник",
+      "name": "DarkPV",
       "amount": "4 000 RUB",
       "type": "gold"
     },
@@ -201,17 +201,17 @@
       "type": "gold"
     },
     {
-      "name": "DarkPV",
+      "name": "Весёлый молочник",
       "amount": "4 000 RUB",
       "type": "gold"
     },
     {
-      "name": "izack25",
+      "name": "Alan_wert",
       "amount": "3 500 RUB",
       "type": "gold"
     },
     {
-      "name": "Alan_wert",
+      "name": "izack25",
       "amount": "3 500 RUB",
       "type": "gold"
     },
@@ -223,6 +223,26 @@
     {
       "name": "Cmerty1",
       "amount": "3 067 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "MEGA_LZGYZKA",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "TihiyUzh",
+      "amount": "3 000 RUB",
       "type": "gold"
     },
     {
@@ -252,26 +272,6 @@
     },
     {
       "name": "UnkAut",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "MEGA_LZGYZKA",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "TihiyUzh",
       "amount": "3 000 RUB",
       "type": "gold"
     },
@@ -333,11 +333,6 @@
       "type": "gold"
     },
     {
-      "name": "KseroCopy",
-      "amount": "1 105.07 RUB",
-      "type": "gold"
-    },
-    {
       "name": "besessia",
       "amount": "1 101 RUB",
       "type": "gold"
@@ -345,6 +340,11 @@
     {
       "name": "Вафля еврея",
       "amount": "1 100 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "KseroCopy",
+      "amount": "1 099.32 RUB",
       "type": "gold"
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "name": "Adaman",
-      "amount": "1 049.74 RUB",
+      "amount": "1 048.32 RUB",
       "type": "gold"
     },
     {
@@ -611,6 +611,11 @@
     }
   ],
   "stream": [
+    {
+      "name": "TihiyUzh",
+      "amount": "1 000 RUB",
+      "type": "gold"
+    },
     {
       "name": "lilShkeks",
       "amount": "867 RUB",
