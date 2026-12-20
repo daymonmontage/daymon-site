@@ -30951,7 +30951,7 @@
   {
     "id": "32982",
     "name": "Grand Theft Auto V",
-    "count": 150,
+    "count": 151,
     "clips": [
       {
         "id": "GlamorousLightBorkPupper-u5KOxwu5C9CIPkMi",
@@ -32152,6 +32152,14 @@
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/58ecafb5-206d-4bb8-982c-d777771fb45a/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/PluckyGrotesqueTurnipHeyGirl-eBFDR827BH1cio5-",
         "created_at": "2026-12-17T20:34:06Z"
+      },
+      {
+        "id": "SavageDependableZucchiniBlargNaut-mH1OCb54PCq85Ajr",
+        "title": "новогодняя песенка",
+        "views": 4,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/65fb7b18-07ae-4ab3-826d-f3618ec045db/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/SavageDependableZucchiniBlargNaut-mH1OCb54PCq85Ajr",
+        "created_at": "2026-12-20T06:21:49Z"
       }
     ],
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-285x380.jpg"
