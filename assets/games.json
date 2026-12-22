@@ -10894,7 +10894,7 @@
       {
         "id": "FantasticPluckyTruffleLitty-D8RS-qu-st6uNiXA",
         "title": "Ай~",
-        "views": 1,
+        "views": 3,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f42b8f20-7878-40d6-9b15-3510190fcc49/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/FantasticPluckyTruffleLitty-D8RS-qu-st6uNiXA",
         "created_at": "2026-12-22T06:48:18Z"
@@ -10902,7 +10902,7 @@
       {
         "id": "KathishTrustworthyStingrayHeyGuys-6qBFVFP0s-MUWVfZ",
         "title": "Спать",
-        "views": 1,
+        "views": 3,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c93c0e1a-8178-4ec4-af98-4c262ce3a958/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/KathishTrustworthyStingrayHeyGuys-6qBFVFP0s-MUWVfZ",
         "created_at": "2026-12-22T06:46:42Z"
@@ -32172,7 +32172,7 @@
       {
         "id": "SavageDependableZucchiniBlargNaut-mH1OCb54PCq85Ajr",
         "title": "новогодняя песенка",
-        "views": 16,
+        "views": 25,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/65fb7b18-07ae-4ab3-826d-f3618ec045db/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/SavageDependableZucchiniBlargNaut-mH1OCb54PCq85Ajr",
         "created_at": "2026-12-20T06:21:49Z"
@@ -45452,6 +45452,46 @@
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/493125_IGDB-285x380.jpg"
   },
   {
+    "id": "833108418",
+    "name": "Lightyear Frontier",
+    "count": 4,
+    "clips": [
+      {
+        "id": "HardThankfulCourgetteCorgiDerp-4_Xb77rX-NB6ud3D",
+        "title": "чухчухв поезде",
+        "views": 3,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4923e77d-edce-40bc-9812-1d0632762b06/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/HardThankfulCourgetteCorgiDerp-4_Xb77rX-NB6ud3D",
+        "created_at": "2026-12-22T07:57:24Z"
+      },
+      {
+        "id": "TawdryTiredQuailSpicyBoy-A2kHFFiyDtCC8-I5",
+        "title": "шо ты, упал?",
+        "views": 12,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/12d267d5-be5c-47b7-816c-84fefc9551e1/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/TawdryTiredQuailSpicyBoy-A2kHFFiyDtCC8-I5",
+        "created_at": "2026-12-22T17:01:39Z"
+      },
+      {
+        "id": "GrotesqueSpineyWolfPRChase-rf75lDQX0QIOswjY",
+        "title": "ай эм зе сторм",
+        "views": 3,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/51c3c814-b416-4f12-b865-fd8e9e091005/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/GrotesqueSpineyWolfPRChase-rf75lDQX0QIOswjY",
+        "created_at": "2026-12-22T18:42:14Z"
+      },
+      {
+        "id": "SmoothExpensiveBunnyRitzMitz-Hutw4XhFTQ6oklj6",
+        "title": "настолько сильно понравилось?",
+        "views": 3,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c506fcdf-46f1-4536-9e12-79e1c83fc5db/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/SmoothExpensiveBunnyRitzMitz-Hutw4XhFTQ6oklj6",
+        "created_at": "2026-12-22T16:48:08Z"
+      }
+    ],
+    "art": "https://static-cdn.jtvnw.net/ttv-boxart/833108418_IGDB-285x380.jpg"
+  },
+  {
     "id": "27284",
     "name": "Retro",
     "count": 3,
@@ -45858,21 +45898,5 @@
       }
     ],
     "art": "https://static-cdn.jtvnw.net/ttv-static/404_boxart-285x380.jpg"
-  },
-  {
-    "id": "833108418",
-    "name": "Lightyear Frontier",
-    "count": 1,
-    "clips": [
-      {
-        "id": "HardThankfulCourgetteCorgiDerp-4_Xb77rX-NB6ud3D",
-        "title": "чухчухв поезде",
-        "views": 1,
-        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4923e77d-edce-40bc-9812-1d0632762b06/landscape/thumb/thumb-0000000000-480x272.jpg",
-        "url": "https://www.twitch.tv/daymonmontage/clip/HardThankfulCourgetteCorgiDerp-4_Xb77rX-NB6ud3D",
-        "created_at": "2026-12-22T07:57:24Z"
-      }
-    ],
-    "art": "https://static-cdn.jtvnw.net/ttv-boxart/833108418_IGDB-285x380.jpg"
   }
 ]
