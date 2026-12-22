@@ -45858,5 +45858,21 @@
       }
     ],
     "art": "https://static-cdn.jtvnw.net/ttv-static/404_boxart-285x380.jpg"
+  },
+  {
+    "id": "833108418",
+    "name": "Lightyear Frontier",
+    "count": 1,
+    "clips": [
+      {
+        "id": "HardThankfulCourgetteCorgiDerp-4_Xb77rX-NB6ud3D",
+        "title": "чухчухв поезде",
+        "views": 1,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4923e77d-edce-40bc-9812-1d0632762b06/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/HardThankfulCourgetteCorgiDerp-4_Xb77rX-NB6ud3D",
+        "created_at": "2026-12-22T07:57:24Z"
+      }
+    ],
+    "art": "https://static-cdn.jtvnw.net/ttv-boxart/833108418_IGDB-285x380.jpg"
   }
 ]
