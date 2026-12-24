@@ -46,6 +46,16 @@
       "type": "gold"
     },
     {
+      "name": "Аноним",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -106,32 +116,7 @@
       "type": "gold"
     },
     {
-      "name": "DeStarInd",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "mazellovvv",
+      "name": "Cmerty1",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -161,7 +146,17 @@
       "type": "gold"
     },
     {
-      "name": "Cmerty1",
+      "name": "mazellovvv",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "DeStarInd",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "HellDream",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -171,7 +166,12 @@
       "type": "gold"
     },
     {
-      "name": "izack25",
+      "name": "HellDream",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "HellDream",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -246,16 +246,6 @@
       "type": "gold"
     },
     {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "izack25",
       "amount": "3 000 RUB",
       "type": "gold"
@@ -286,7 +276,17 @@
       "type": "gold"
     },
     {
-      "name": "Аноним",
+      "name": "borodon5",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "borodon5",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "F14",
       "amount": "3 000 RUB",
       "type": "gold"
     }
@@ -328,11 +328,6 @@
       "type": "gold"
     },
     {
-      "name": "KseroCopy",
-      "amount": "1 105.07 RUB",
-      "type": "gold"
-    },
-    {
       "name": "besessia",
       "amount": "1 101 RUB",
       "type": "gold"
@@ -340,6 +335,11 @@
     {
       "name": "Вафля еврея",
       "amount": "1 100 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "KseroCopy",
+      "amount": "1 092.78 RUB",
       "type": "gold"
     },
     {
@@ -354,7 +354,7 @@
     },
     {
       "name": "Adaman",
-      "amount": "1 049.74 RUB",
+      "amount": "1 047.99 RUB",
       "type": "gold"
     },
     {
