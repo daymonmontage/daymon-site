@@ -42406,7 +42406,7 @@
   {
     "id": "509672",
     "name": "IRL",
-    "count": 18,
+    "count": 20,
     "clips": [
       {
         "id": "HilariousUglyCourgetteNononoCat-zntDN4qFdwOwU2Dp",
@@ -42551,6 +42551,22 @@
         "thumb": "",
         "url": "https://www.twitch.tv/daymonmontage/clip/CuteMoralAdminKippa-5lChzLXCQJWBRMSI",
         "created_at": "2026-12-11T11:01:13Z"
+      },
+      {
+        "id": "ZealousColorfulSushiNotATK-jgGn2ZGAadV-wtAC",
+        "title": "на фотолупы пойдёшь",
+        "views": 2,
+        "thumb": "",
+        "url": "https://www.twitch.tv/daymonmontage/clip/ZealousColorfulSushiNotATK-jgGn2ZGAadV-wtAC",
+        "created_at": "2026-12-25T14:21:41Z"
+      },
+      {
+        "id": "DelightfulObliviousSquidBloodTrail-5Nb3Ws0aCe-8fKqs",
+        "title": "фуб на фотолупы",
+        "views": 1,
+        "thumb": "",
+        "url": "https://www.twitch.tv/daymonmontage/clip/DelightfulObliviousSquidBloodTrail-5Nb3Ws0aCe-8fKqs",
+        "created_at": "2026-12-25T14:36:09Z"
       }
     ],
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/509672-285x380.jpg"
@@ -43827,7 +43843,7 @@
       {
         "id": "TawdryTiredQuailSpicyBoy-A2kHFFiyDtCC8-I5",
         "title": "шо ты, упал?",
-        "views": 32,
+        "views": 34,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/12d267d5-be5c-47b7-816c-84fefc9551e1/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/TawdryTiredQuailSpicyBoy-A2kHFFiyDtCC8-I5",
         "created_at": "2026-12-22T17:01:39Z"
@@ -43835,7 +43851,7 @@
       {
         "id": "GrotesqueSpineyWolfPRChase-rf75lDQX0QIOswjY",
         "title": "ай эм зе сторм",
-        "views": 16,
+        "views": 17,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/51c3c814-b416-4f12-b865-fd8e9e091005/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/GrotesqueSpineyWolfPRChase-rf75lDQX0QIOswjY",
         "created_at": "2026-12-22T18:42:14Z"
