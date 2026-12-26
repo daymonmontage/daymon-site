@@ -86,6 +86,21 @@
       "type": "gold"
     },
     {
+      "name": "Cmerty1",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "mazellovvv",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -137,21 +152,6 @@
     },
     {
       "name": "Какащке",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Cmerty1",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -226,6 +226,16 @@
       "type": "gold"
     },
     {
+      "name": "F14",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "F14",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "izack25",
       "amount": "3 000 RUB",
       "type": "gold"
@@ -279,19 +289,14 @@
       "name": "IDMerzo",
       "amount": "3 000 RUB",
       "type": "gold"
-    },
-    {
-      "name": "EGR",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
     }
   ],
   "year": [
+    {
+      "name": "Дед Мороз (не drugcat404)",
+      "amount": "1 500 RUB",
+      "type": "gold"
+    },
     {
       "name": "Edward_dragon",
       "amount": "1 400 RUB",
@@ -339,7 +344,7 @@
     },
     {
       "name": "KseroCopy",
-      "amount": "1 092.78 RUB",
+      "amount": "1 079.85 RUB",
       "type": "gold"
     },
     {
@@ -354,17 +359,12 @@
     },
     {
       "name": "Adaman",
-      "amount": "1 047.99 RUB",
+      "amount": "1 046 RUB",
       "type": "gold"
     },
     {
       "name": "Оуджизок",
       "amount": "1 001 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Дед Мороз (не drugcat404)",
-      "amount": "1 000 RUB",
       "type": "gold"
     },
     {
@@ -610,5 +610,11 @@
       "type": "gold"
     }
   ],
-  "stream": []
+  "stream": [
+    {
+      "name": "Дед Мороз (не drugcat404)",
+      "amount": "500 RUB",
+      "type": "normal"
+    }
+  ]
 }
