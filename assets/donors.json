@@ -26,6 +26,26 @@
       "type": "gold"
     },
     {
+      "name": "TihiyUzh",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -106,31 +126,6 @@
       "type": "gold"
     },
     {
-      "name": "DeStarInd",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "Пиво Махно(gamenew_joy)",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -156,22 +151,27 @@
       "type": "gold"
     },
     {
-      "name": "TihiyUzh",
+      "name": "DeStarInd",
       "amount": "5 000 RUB",
       "type": "gold"
     },
     {
-      "name": "izack25",
+      "name": "HellDream",
       "amount": "5 000 RUB",
       "type": "gold"
     },
     {
-      "name": "izack25",
+      "name": "Аноним",
       "amount": "5 000 RUB",
       "type": "gold"
     },
     {
-      "name": "izack25",
+      "name": "HellDream",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "HellDream",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -183,6 +183,11 @@
     {
       "name": "EGR",
       "amount": "4 472.51 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "DarkPV",
+      "amount": "4 000 RUB",
       "type": "gold"
     },
     {
@@ -201,17 +206,12 @@
       "type": "gold"
     },
     {
-      "name": "DarkPV",
-      "amount": "4 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
+      "name": "Alan_wert",
       "amount": "3 500 RUB",
       "type": "gold"
     },
     {
-      "name": "Alan_wert",
+      "name": "izack25",
       "amount": "3 500 RUB",
       "type": "gold"
     },
@@ -226,12 +226,22 @@
       "type": "gold"
     },
     {
-      "name": "F14",
+      "name": "MEGA_LZGYZKA",
       "amount": "3 000 RUB",
       "type": "gold"
     },
     {
-      "name": "F14",
+      "name": "izack25",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "TihiyUzh",
       "amount": "3 000 RUB",
       "type": "gold"
     },
@@ -277,16 +287,6 @@
     },
     {
       "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "IDMerzo",
       "amount": "3 000 RUB",
       "type": "gold"
     }
@@ -344,7 +344,7 @@
     },
     {
       "name": "KseroCopy",
-      "amount": "1 079.85 RUB",
+      "amount": "1 092.78 RUB",
       "type": "gold"
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "name": "Adaman",
-      "amount": "1 046 RUB",
+      "amount": "1 047.99 RUB",
       "type": "gold"
     },
     {
@@ -610,11 +610,5 @@
       "type": "gold"
     }
   ],
-  "stream": [
-    {
-      "name": "Дед Мороз (не drugcat404)",
-      "amount": "500 RUB",
-      "type": "normal"
-    }
-  ]
+  "stream": []
 }
