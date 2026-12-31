@@ -37167,7 +37167,7 @@
   {
     "id": "509672",
     "name": "IRL",
-    "count": 47,
+    "count": 49,
     "clips": [
       {
         "id": "HilariousUglyCourgetteNononoCat-zntDN4qFdwOwU2Dp",
@@ -37544,6 +37544,22 @@
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2c42dcb4-2a78-404c-8829-fa9bc8165cd3/landscape/thumb/thumb-0000000000-480x272.jpg",
         "url": "https://www.twitch.tv/daymonmontage/clip/EsteemedAmorphousAmazonWow-o-5Gn2eRtulcXS40",
         "created_at": "2026-12-30T20:29:23Z"
+      },
+      {
+        "id": "EnticingSpikyDinosaurFeelsBadMan-qD2d_esUNfyH7SY7",
+        "title": "что же там происходит",
+        "views": 1,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bfeeb82b-b9f7-42d8-a4b5-621e2436034b/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/EnticingSpikyDinosaurFeelsBadMan-qD2d_esUNfyH7SY7",
+        "created_at": "2026-12-30T23:53:54Z"
+      },
+      {
+        "id": "EagerFilthyNigiriHeyGirl-SuNdJqouOmC88JLI",
+        "title": "В новогоднюю ночь чудеса случаются, а бананы долго не живут",
+        "views": 1,
+        "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/377a94df-2223-4739-b4fd-fd89b6d123bf/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "url": "https://www.twitch.tv/daymonmontage/clip/EagerFilthyNigiriHeyGirl-SuNdJqouOmC88JLI",
+        "created_at": "2026-12-30T20:22:03Z"
       }
     ],
     "art": "https://static-cdn.jtvnw.net/ttv-boxart/509672-285x380.jpg"
