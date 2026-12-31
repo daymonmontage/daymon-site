@@ -46,6 +46,31 @@
       "type": "gold"
     },
     {
+      "name": "DeStarInd",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "HellDream",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Аноним",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "HellDream",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "HellDream",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -106,27 +131,7 @@
       "type": "gold"
     },
     {
-      "name": "DeStarInd",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "HellDream",
+      "name": "Cmerty1",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -142,16 +147,6 @@
     },
     {
       "name": "izack25",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "MEGA_LZGYZKA",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -181,7 +176,12 @@
       "type": "gold"
     },
     {
-      "name": "Cmerty1",
+      "name": "MEGA_LZGYZKA",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -256,37 +256,37 @@
       "type": "gold"
     },
     {
-      "name": "izack25",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "izack25",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "Аноним",
       "amount": "3 000 RUB",
       "type": "gold"
     },
     {
+      "name": "IDMerzo",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "EGR",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "F14",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "F14",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "izack25",
       "amount": "3 000 RUB",
       "type": "gold"
     },
     {
-      "name": "lilShkeks",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "UnkAut",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Аноним",
+      "name": "izack25",
       "amount": "3 000 RUB",
       "type": "gold"
     }
@@ -349,7 +349,7 @@
     },
     {
       "name": "KseroCopy",
-      "amount": "1 079.85 RUB",
+      "amount": "1 092.78 RUB",
       "type": "gold"
     },
     {
@@ -364,7 +364,7 @@
     },
     {
       "name": "Adaman",
-      "amount": "1 046 RUB",
+      "amount": "1 047.99 RUB",
       "type": "gold"
     },
     {
@@ -600,21 +600,15 @@
       "type": "gold"
     },
     {
-      "name": "MEGA_LZGYZKA",
+      "name": "Cmerty1",
       "amount": "5 000 RUB",
       "type": "gold"
     },
     {
-      "name": "lilShkeks",
+      "name": "MEGA_LZGYZKA",
       "amount": "5 000 RUB",
       "type": "gold"
     }
   ],
-  "stream": [
-    {
-      "name": "Lostie_13",
-      "amount": "500 RUB",
-      "type": "normal"
-    }
-  ]
+  "stream": []
 }
