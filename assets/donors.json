@@ -31,7 +31,12 @@
       "type": "gold"
     },
     {
-      "name": "mazellovvv",
+      "name": "Аноним",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "izack25",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -56,12 +61,27 @@
       "type": "gold"
     },
     {
-      "name": "Аноним",
+      "name": "Пиво Махно(gamenew_joy)",
       "amount": "5 000 RUB",
       "type": "gold"
     },
     {
-      "name": "izack25",
+      "name": "love _19302",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "love _19302",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Пиво Махно(gamenew_joy)",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Какащке",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -87,6 +107,21 @@
     },
     {
       "name": "HellDream",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "mazellovvv",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "MEGA_LZGYZKA",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -151,41 +186,6 @@
       "type": "gold"
     },
     {
-      "name": "MEGA_LZGYZKA",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "lilShkeks",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Пиво Махно(gamenew_joy)",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "love _19302",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "love _19302",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Пиво Махно(gamenew_joy)",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Какащке",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "МиссHorek",
       "amount": "4 999 RUB",
       "type": "gold"
@@ -236,21 +236,6 @@
       "type": "gold"
     },
     {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "F14",
-      "amount": "3 000 RUB",
-      "type": "gold"
-    },
-    {
       "name": "MEGA_LZGYZKA",
       "amount": "3 000 RUB",
       "type": "gold"
@@ -267,6 +252,16 @@
     },
     {
       "name": "TihiyUzh",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "borodon5",
+      "amount": "3 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "borodon5",
       "amount": "3 000 RUB",
       "type": "gold"
     },
@@ -289,6 +284,11 @@
       "name": "F14",
       "amount": "3 000 RUB",
       "type": "gold"
+    },
+    {
+      "name": "F14",
+      "amount": "3 000 RUB",
+      "type": "gold"
     }
   ],
   "year": [],
@@ -304,8 +304,8 @@
       "type": "gold"
     },
     {
-      "name": "Аноним",
-      "amount": "10 000 RUB",
+      "name": "Cmerty1",
+      "amount": "5 000 RUB",
       "type": "gold"
     },
     {
