@@ -26,6 +26,11 @@
       "type": "gold"
     },
     {
+      "name": "Cmerty1",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "mazellovvv",
       "amount": "5 000 RUB",
       "type": "gold"
@@ -82,41 +87,6 @@
     },
     {
       "name": "HellDream",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Пиво Махно(gamenew_joy)",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "love _19302",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "love _19302",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Пиво Махно(gamenew_joy)",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Какащке",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "MEGA_LZGYZKA",
-      "amount": "5 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -181,7 +151,37 @@
       "type": "gold"
     },
     {
-      "name": "Cmerty1",
+      "name": "MEGA_LZGYZKA",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "lilShkeks",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Пиво Махно(gamenew_joy)",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "love _19302",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "love _19302",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Пиво Махно(gamenew_joy)",
+      "amount": "5 000 RUB",
+      "type": "gold"
+    },
+    {
+      "name": "Какащке",
       "amount": "5 000 RUB",
       "type": "gold"
     },
@@ -196,6 +196,11 @@
       "type": "gold"
     },
     {
+      "name": "Весёлый молочник",
+      "amount": "4 000 RUB",
+      "type": "gold"
+    },
+    {
       "name": "DarkPV",
       "amount": "4 000 RUB",
       "type": "gold"
@@ -207,11 +212,6 @@
     },
     {
       "name": "CyborgRasty",
-      "amount": "4 000 RUB",
-      "type": "gold"
-    },
-    {
-      "name": "Весёлый молочник",
       "amount": "4 000 RUB",
       "type": "gold"
     },
@@ -309,12 +309,12 @@
       "type": "gold"
     },
     {
-      "name": "Cmerty1",
+      "name": "lilShkeks",
       "amount": "5 000 RUB",
       "type": "gold"
     },
     {
-      "name": "lilShkeks",
+      "name": "MEGA_LZGYZKA",
       "amount": "5 000 RUB",
       "type": "gold"
     }
